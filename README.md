@@ -139,7 +139,7 @@
 ### 📫 Contact Me
 
 - 📧 **Email:** [ankitvermasultanpur9026@gmail.com](mailto:ankitvermasultanpur9026@gmail.com)
-- 📄 **Resume:** [View Resume](https://github.com/ankitiqcode/Ankit-Verma-Resume)
+- 📄 **Resume:** [View Resume](https://drive.google.com/file/d/1Jvh8PbHkFkCDG42cNwFQvo1f8_0IwcMr/view?usp=drive_link)
 - 💼 **LinkedIn:** [ankitiqcode](https://www.linkedin.com/in/ankitiqcode)
 
 ---
